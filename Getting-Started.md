@@ -1,5 +1,6 @@
 ## Getting Started
 
+* Apple Augmented Reality [(docs)](https://developer.apple.com/augmented-reality/)
 * NLTK [(docs)](https://www.nltk.org/)
 * Flask [(docs)](https://flask.palletsprojects.com/en/2.2.x/)
 * Spotipy [(docs)](https://spotipy.readthedocs.io/en/2.22.1/)
