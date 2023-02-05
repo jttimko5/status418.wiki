@@ -3,7 +3,7 @@
 
 [Getting Started](https://github.com/jttimko5/status418/wiki/Getting-Started)
 
-[Model and Engine]
+[Model and Engine](https://github.com/jttimko5/status418/wiki/Model-and-Engine)
 
 [APIs and Controller]
 
