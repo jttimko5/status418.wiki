@@ -1,7 +1,7 @@
 ## APIs and Controllers
 
 ### Our API
-Our Flask backend server will have have a single endpoint that receives the 'raw' scanned text from the front end, which will obtain using Apple Vision Framework. On receiving the text, it will make calls to NLTK or other NLP tools to parse out keywords from the raw text. Important keywords are dates, times, locations, names, and other important words. Once the keywords have been collected and categorized, the server will package them into JSON and send them back to the frontend. Tentative plan for the json is [keyword, type, importance]. Importance would be a measure such as frequency within the text or specificity of the word (e.g. Australian Shepherd vs. dog)
+>Our Flask backend server will have have a single endpoint that receives the 'raw' scanned text from the front end, which will obtain using Apple Vision Framework. On receiving the text, it will make calls to NLTK or other NLP tools to parse out keywords from the raw text. Important keywords include dates, times, locations, names, and other important words. Once the keywords have been collected and categorized, the server will package them into JSON and send them back to the frontend. Tentative plan for the json is [keyword, type, importance]. Importance would be a measure such as frequency within the text or specificity of the word (e.g. Australian Shepherd vs. dog)
 
 ### Other APIs
 1. Apple Vision Framework 
