@@ -1,8 +1,8 @@
 ## Getting Started
 
 * NLTK [(docs)](https://www.nltk.org/)
-* flask [(docs)](https://flask.palletsprojects.com/en/2.2.x/)
-* spotipy [(docs)](https://spotipy.readthedocs.io/en/2.22.1/)
+* Flask [(docs)](https://flask.palletsprojects.com/en/2.2.x/)
+* Spotipy [(docs)](https://spotipy.readthedocs.io/en/2.22.1/)
 * Apple Vision Framework [(docs)](https://developer.apple.com/documentation/vision)
 * PhotoKit [(docs)](https://developer.apple.com/documentation/photokit)
 * EventKit [(docs)](https://developer.apple.com/documentation/eventkit)
