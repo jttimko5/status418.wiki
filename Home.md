@@ -7,6 +7,6 @@
 
 [APIs and Controller](https://github.com/jttimko5/status418/wiki/APIs-and-Controllers)
 
-[View UI/UX]
+[View UI/UX](https://github.com/jttimko5/status418/wiki/View-UI-UX)
 
 [Team Roster]
