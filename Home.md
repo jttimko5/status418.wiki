@@ -9,4 +9,4 @@
 
 [View UI/UX](https://github.com/jttimko5/status418/wiki/View-UI-UX)
 
-[Team Roster]
+[Team Roster](https://github.com/jttimko5/status418/wiki/Team-Roster)
