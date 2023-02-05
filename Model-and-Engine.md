@@ -9,6 +9,6 @@
 
 We use the Python Flask framework for our backend server. The server is responsible for handling the word-parsing function as well as sending extracted keywords back to the front. Our server will be deployed as a Docker application, while hosted and run on AWS.
 
-Since this is an under-developed project, we will keep a rich goal of also making the server responsible for local/online storage, but for now we will keep the text storge to the user's phone local storge.
+Since this is an under-developed project, we will keep a rich goal of also making the server responsible for local/online storage, but for now we will keep the text storage to the user's phone local storage.
 
 scan on phone -> convert to text -> send to server -> giveback keywords
