@@ -18,3 +18,6 @@
 >* Display images, videos, calendar events, fitness data, and any other media using Apple's AR tools around the notebook. 
 
 5. (tentatively) other APIs
+>* Retrieve music from Spotify using Spotipy.
+>* Find related content via MediaWiki Action API.
+>* Access users' Google Calendar via its API. 
