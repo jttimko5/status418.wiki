@@ -17,6 +17,9 @@ The basic working flow will be: scan on phone -> convert to text -> send to serv
 ### Frontend server
 We are working on the development of an IOS application with Swift and all the frontend components should be done with Swift. 
 
+#### Handwriting Recognization
+We are going to use Apple Vision Framework to retrieve the text from the journals and then send the text to the backend for keyword extraction. 
+
 #### Media and Images
 The media and images will be accessed by third-party SDKs SDWebImage and Alamofire, and using CocoaPods as the open-source package manager. The app will be able to access the users' albums and cameras after permission are granted. We are using apple vision framework API with camera access, which helps to take and scan photos that contain the users' handwritten text and send it to the backend.
 
