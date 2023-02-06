@@ -20,5 +20,5 @@ We are working on the development of an IOS application with Swift and all the f
 #### Media and Images
 The media and images will be accessed by third-party SDKs SDWebImage and Alamofire, and using CocoaPods as the open-source package manager. The app will be able to access the users' albums and cameras after permission are granted. We are using apple vision framework API with camera access, which helps to take and scan photos that contain the users' handwritten text and send it to the backend.
 
-### Text conversion and AR displaying
+#### Text conversion and AR displaying
 After the Flask backend received the converted text, it will split the text into multiple parts, and automatically extract the keywords from the content. The extracted keywords will be sent back to the front, while we will use PhotoKit, EventKit and HealthKit supported by Apple to display the keywords related event. For all API related issues or functionality, please visit the APIs and Controllers part.
