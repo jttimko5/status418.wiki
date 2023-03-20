@@ -17,4 +17,12 @@ When a user opens the app, they will be presented with a blank screen containing
 
 <img width="283" alt="Screenshot 2023-03-20 at 11 29 31 AM" src="https://user-images.githubusercontent.com/57604132/226388842-3be7940d-8c03-488f-92d1-129e7a3c4fda.png">
 
-In addition, we added a photo gallery button that allows users to choose a previously taken picture as their journal scan because we thought this gave more flexibility to the customer. We picked a common photo gallery picture to make this option clear to the user. 
+In addition, we added a photo gallery button that allows users to choose a previously taken picture as their journal scan because we thought this gave more flexibility to the customer. We picked a common photo gallery picture to make this option clear to the user. Once the user is satisfied with their picture of their journal, they will click the arrow and move onto the next part of the UI/UX flow.
+
+## Correcting or Adding Keywords/Dates
+
+<img width="606" alt="Screenshot 2023-03-20 at 11 34 30 AM" src="https://user-images.githubusercontent.com/57604132/226390162-bb01696a-2b71-4e71-a15f-0af3f5b70cc1.png">
+
+
+
+
