@@ -4,4 +4,7 @@
 [Figma Link](https://www.figma.com/file/EdsJp3AdsvTaDFxrjYMWHy/SmartNote-Flow-Map?node-id=21-88&t=0p3zy6tG3X7sEW1q-0)
 
 ## UI/UX Design
-we
+Our UI/UX can be broken down into 3 different sections:
+1. Scanning the journal entry
+2. Correcting or adding keywords/dates
+3. Interacting with relevant media displayed in AR
