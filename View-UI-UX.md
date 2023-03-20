@@ -23,6 +23,15 @@ In addition, we added a photo gallery button that allows users to choose a previ
 
 <img width="606" alt="Screenshot 2023-03-20 at 11 34 30 AM" src="https://user-images.githubusercontent.com/57604132/226390162-bb01696a-2b71-4e71-a15f-0af3f5b70cc1.png">
 
+Now that a scan has been taken, keywords and dates will be parsed from the picture using a handwriting recognition API and displayed in a list. The user has the ability to edit any keywords that may have a spelling error using the edit button, or delete keywords that were chosen that are not actually all that relevant to their journal entry by swiping left on the list. Furthermore, any keywords that were not picked up by the API can be manually added by the user using the + button. 
+
+Based on our usability testing, there was little to no confusion in how to navigate this part of the UI/UX flow (users had 100% success rate in adding and modifying keywords), however we wanted to make it extra clear by adding a text box to add keywords and a 'Edit' button so that they know they can edit. We added the delete feature since doing the usability testing but are confident users will be able to find this feature since it is a commonly used action on the iPhone.
+
+## Interacting with Relevant Media Displayed in AR
+
+<img width="723" alt="Screenshot 2023-03-20 at 11 52 13 AM" src="https://user-images.githubusercontent.com/57604132/226395269-cfe566e5-1fd2-40d9-849a-6e8f2c3450ca.png">
+
+This part of the usability flow deals with the media displayed in AR. During the usability test, users only had a 40% success rate when trying to move AR objects around. While this is not good, we believe that this is a result of the tests being done with paper mockups of the UI. When you see AR objects on an actual phone it is much more clear that they can be moved around. For the AR objects that can be interacted with such as photos, videos and calendar events, 
 
 
 
