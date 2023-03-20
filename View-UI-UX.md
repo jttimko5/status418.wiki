@@ -31,7 +31,9 @@ Based on our usability testing, there was little to no confusion in how to navig
 
 <img width="723" alt="Screenshot 2023-03-20 at 11 52 13 AM" src="https://user-images.githubusercontent.com/57604132/226395269-cfe566e5-1fd2-40d9-849a-6e8f2c3450ca.png">
 
-This part of the usability flow deals with the media displayed in AR. During the usability test, users only had a 40% success rate when trying to move AR objects around. While this is not good, we believe that this is a result of the tests being done with paper mockups of the UI. When you see AR objects on an actual phone it is much more clear that they can be moved around. For the AR objects that can be interacted with such as photos, videos and calendar events, 
+This part of the usability flow deals with the media displayed in AR. During the usability test, users only had a 40% success rate when trying to move AR objects around. While this is not good, we believe that this is a result of the tests being done with paper mockups of the UI. When you see AR objects on an actual phone it is much more clear that they can be moved around. For the AR objects that can be interacted with such as photos, videos, and calendar events, we make it clear that there is an action associated with them. For the calendar events, there is a finger that indicates you can click on it to expand it to find out more about the date. For the photos, there is clear swipe functionality indicated by the dots and any videos or audio that comes up will have a play button over it.
+
+It is worthy to note that during the usability testing users struggled with starting a new journal scan (only a 60% success rate). As a result, in all the 
 
 
 
