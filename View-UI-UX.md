@@ -33,7 +33,7 @@ Based on our usability testing, there was little to no confusion in how to navig
 
 This part of the usability flow deals with the media displayed in AR. During the usability test, users only had a 40% success rate when trying to move AR objects around. While this is not good, we believe that this is a result of the tests being done with paper mockups of the UI. When you see AR objects on an actual phone it is much more clear that they can be moved around. For the AR objects that can be interacted with such as photos, videos, and calendar events, we make it clear that there is an action associated with them. For the calendar events, there is a finger that indicates you can click on it to expand it to find out more about the date. For the photos, there is clear swipe functionality indicated by the dots and any videos or audio that comes up will have a play button over it.
 
-It is worthy to note that during the usability testing users struggled with starting a new journal scan (only a 60% success rate). As a result, in all the 
+It is worthy to note that during the usability testing users struggled with starting a new journal scan (only a 60% success rate). As a result, in the AR view there is a back button that allows users to navigate back to the list of keywords to make other edits and in this view the back button takes the user back to the homepage to start a new scan. This is a much better design than what was used during the usability test and very intuitive for the user to go back to the start of the user flow. 
 
 
 
