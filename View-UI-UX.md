@@ -8,3 +8,8 @@ Our UI/UX can be broken down into 3 different sections:
 1. Scanning the journal entry
 2. Correcting or adding keywords/dates
 3. Interacting with relevant media displayed in AR
+
+## Scanning the Journal Entry
+
+<img width="1157" alt="Screenshot 2023-03-20 at 11 25 07 AM" src="https://user-images.githubusercontent.com/57604132/226387610-89171a9d-117f-4a87-95c5-3af5f737eb5c.png">
+
