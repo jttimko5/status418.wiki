@@ -1,18 +1,18 @@
-## Story map
+# Story map
 ![status418 story map](https://user-images.githubusercontent.com/104288141/216850526-bdbc113a-ac56-41f3-9909-03e4884df21e.png)
 
 
-## Engine architecture
+# Engine architecture
 <img width="877" alt="image" src="https://user-images.githubusercontent.com/104288141/216851372-f41f4e94-98f5-485d-b307-187228353286.png">
 
-### Backend server
+## Backend server
 We use the Python Flask framework for our backend server. The server is responsible for handling the word-parsing function as well as sending extracted keywords back to the front. Our server will be deployed as a Docker application, while hosted and run on AWS.
 
 Since this is an under-developed project, we will keep a rich goal of also making the server responsible for local/online storage, but for now, we will keep the text storage to the user's phone local storage.
 
 The basic working flow will be: scan on phone -> convert to text -> send to server -> giveback keywords.
 
-### Frontend server
+## Frontend server
 We are working on the development of an IOS application with Swift and all the frontend components should be done with Swift. 
 
 #### Handwriting Recognization
