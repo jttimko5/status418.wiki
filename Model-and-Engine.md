@@ -1,6 +1,8 @@
 # Story Map
 ![status418 story map](https://user-images.githubusercontent.com/104288141/216850526-bdbc113a-ac56-41f3-9909-03e4884df21e.png)
 
+## Media Integration
+The core of our app comes from finding media that is relevant to the user's journal entries and displaying it in augmented reality. To create a comprehensive experience for the user, we source media from a variety of Apple features, including photos, videos, calendar, and health.
 
 # Engine Architecture
 <img width="877" alt="image" src="https://user-images.githubusercontent.com/104288141/216851372-f41f4e94-98f5-485d-b307-187228353286.png">
