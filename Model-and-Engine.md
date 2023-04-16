@@ -4,14 +4,12 @@
 ## Media Integration
 The core of our app comes from finding media that is relevant to the user's journal entries and displaying it in augmented reality. To create a comprehensive experience for the user, we source media from a variety of Apple features, including photos, videos, calendar, and health.
 
-[Link to Photos Access](https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/frontend/SmartNote/ImageExtraction.swift#L118)
+[Code for Photos Access](https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/frontend/SmartNote/ImageExtraction.swift#L118)
+[Code for Videos Access](https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/frontend/SmartNote/ExtractVideo.swift#L3)
+[Code for Calendar Access](https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/frontend/SmartNote/EventAccess.swift#L22)
+[Code for Health Access](https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/frontend/SmartNote/HealthAccess.swift#L80)
 
-[Link to Videos Access](https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/frontend/SmartNote/ExtractVideo.swift#L3)
-
-[Link to Calendar Access](https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/frontend/SmartNote/EventAccess.swift#L22)
-
-[Link to Health Access](https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/frontend/SmartNote/HealthAccess.swift#L80)
-
+When a user submits their journal entry and opens up the AR View, a dispatcher calls each of these functions on a seperate thread, and then displays their results on the main thread [Dispatcher Code](https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/frontend/SmartNote/SmartNoteARView.swift#L46).
 
 
 # Engine Architecture
