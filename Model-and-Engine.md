@@ -6,7 +6,11 @@ The core of our app comes from finding media that is relevant to the user's jour
 
 [Link to Photos Access](https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/frontend/SmartNote/ImageExtraction.swift#L118)
 
-[Link to Calendar Access](https://github.com/jttimko5/status418/blob/main/frontend/SmartNote/EventAccess.swift#:~:text=%7D-,func%20pullEvents(dates%3A%20%5BDate%3F%5D)%20%2D%3E%20String%3F%20%7B,%7D,-Give%20feedback)
+[Link to Videos Access](https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/frontend/SmartNote/ExtractVideo.swift#L3)
+
+[Link to Calendar Access](https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/frontend/SmartNote/EventAccess.swift#L22)
+
+[Link to Health Access](https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/frontend/SmartNote/HealthAccess.swift#L80)
 
 
 
