@@ -4,6 +4,12 @@
 ## Media Integration
 The core of our app comes from finding media that is relevant to the user's journal entries and displaying it in augmented reality. To create a comprehensive experience for the user, we source media from a variety of Apple features, including photos, videos, calendar, and health.
 
+[Link to Photos Access](https://github.com/jttimko5/status418/blob/main/frontend/SmartNote/ImageExtraction.swift#:~:text=%7D-,func%20showPhotosForKeywords(keywords%3A%20%5BString%5D%2C%20time%3A%20%5BString%5D),%7D,-Give%20feedback)
+
+[Link to Calendar Access](https://github.com/jttimko5/status418/blob/main/frontend/SmartNote/EventAccess.swift#:~:text=%7D-,func%20pullEvents(dates%3A%20%5BDate%3F%5D)%20%2D%3E%20String%3F%20%7B,%7D,-Give%20feedback)
+
+
+
 # Engine Architecture
 <img width="877" alt="image" src="https://user-images.githubusercontent.com/104288141/216851372-f41f4e94-98f5-485d-b307-187228353286.png">
 
