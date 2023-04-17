@@ -19,6 +19,9 @@ When a user opens the app, they will be presented with a blank screen containing
 
 In addition, we added a photo gallery button that allows users to choose a previously taken picture as their journal scan because we thought this gave more flexibility to the customer. We picked a common photo gallery picture to make this option clear to the user. Once the user is satisfied with their picture of their journal, they will click the arrow and move onto the next part of the UI/UX flow.
 
+Our photo scanning UI/UX: [Here](https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/frontend/SmartNote/ContentView.swift#L22-L89)
+and handlers for the photo objects: [Here](https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/frontend/SmartNote/ImageView.swift#L12-L49)
+
 ## Correcting or Adding Keywords/Dates
 
 <img width="606" alt="Screenshot 2023-03-20 at 11 34 30 AM" src="https://user-images.githubusercontent.com/57604132/226390162-bb01696a-2b71-4e71-a15f-0af3f5b70cc1.png">
