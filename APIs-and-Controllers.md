@@ -5,7 +5,9 @@
 
 ### Other APIs
 1. Apple Vision Framework 
->* Call Apple Vision Framework to transcribe the photo selected by the user into digital text [The call to vision] 
+>* Call Apple Vision Framework to transcribe the photo selected by the user into digital text [the function](https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/frontend/SmartNote/EventAccess.swift#L22-L64)
+
+[The call to vision] 
 (https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/frontend/SmartNote/ContentView.swift#L91-L102) 
 >* Send the text transcript to the flask backend server.
 
