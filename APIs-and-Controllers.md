@@ -10,7 +10,7 @@
 
 2. Apple PhotoKit, EventKit, HealthKit
 >* Using PhotoKit, retrieve photos and videos on the user's phone in accordance with the keywords, especially corresponding to date, locations, and other keywords using content recognition. 
->* Using EventKit, retrieve calendar events and reminders from the day or otherwise according to keywords.
+>* Using EventKit, retrieve calendar events from the date(s) that are passed in to the function. The function creates a window of a day on either side of each date, and accesses the event store to retrieve any calendar events within those windows. It concatenates these into a '\n' separated string and returns that. [the function](https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/frontend/SmartNote/EventAccess.swift#L22-L64)
 >* Using HealthKit, retrieve fitness data from the day or otherwise associated with keywords.
 
 3. Apple Augmented Reality
