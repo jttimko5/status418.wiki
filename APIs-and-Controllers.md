@@ -16,7 +16,5 @@
 3. Apple Augmented Reality
 >* Display images, videos, calendar events, fitness data, and any other media using Apple's AR tools around the notebook. 
 
-4. (tentatively) other APIs
->* Retrieve music from Spotify using Spotipy.
->* Find related content via MediaWiki Action API.
->* Access users' Google Calendar via its API. 
+4. other APIs
+>* Although its results were never delivered to AR, we used googleNews API to fetch headlines from the relevant date. [the function](https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/backend/backend/get_news.py#L6-L25)
