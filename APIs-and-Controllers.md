@@ -6,7 +6,7 @@
 ### Other APIs
 1. Apple Vision Framework 
 >* Call Apple Vision Framework to transcribe the photo selected by the user into digital text [the call to vision](https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/frontend/SmartNote/ContentView.swift#L91-L102)
->* Send the text transcript to the flask backend server to be parsed for keywords and dates .
+>* Send the text transcript to the flask backend server to be parsed for keywords and dates [the call to backend server](https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/frontend/SmartNote/ContentView.swift#L104-L142).
 
 2. Apple PhotoKit, EventKit, HealthKit
 >* Using PhotoKit, retrieve photos and videos on the user's phone in accordance with the keywords, especially corresponding to date, locations, and other keywords using content recognition. 
