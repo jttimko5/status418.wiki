@@ -1,10 +1,10 @@
 ## Getting Started
 
 - Our application includes cocoapods:
--> laptop$ brew install cocoapods
--> laptop$ cd # to <SmartNote> project folder
--> laptop$ pod init
--> laptop$ pod install
+- > laptop$ brew install cocoapods
+- > laptop$ cd # to <SmartNote> project folder
+- > laptop$ pod init
+- > laptop$ pod install
 
 
 * Apple Augmented Reality [(docs)](https://developer.apple.com/augmented-reality/)
