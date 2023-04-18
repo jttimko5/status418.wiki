@@ -28,7 +28,7 @@ Now that a scan has been taken, keywords and dates will be parsed from the pictu
 
 Based on our usability testing, there was little to no confusion in how to navigate this part of the UI/UX flow (users had 100% success rate in adding and modifying keywords), however we wanted to make it extra clear by adding a text box to add keywords and a 'Edit' button so that they know they can edit. We added the delete feature since doing the usability testing but are confident users will be able to find this feature since it is a commonly used action on the iPhone.
 
-The list of keywords and date text box: [Here](https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/frontend/SmartNote/ContentView.swift#L161-L203) and the edit and add buttons along with the button that brings you to the AR View: [Here](https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/frontend/SmartNote/ContentView.swift#L205-L238)
+The list of keywords and date text box UI/UX: [Here](https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/frontend/SmartNote/ContentView.swift#L161-L203) and the edit and add buttons along with the button that brings you to the AR View: [Here](https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/frontend/SmartNote/ContentView.swift#L205-L238)
 
 ## Interacting with Relevant Media Displayed in AR
 <img width="393" alt="Screen Shot 2023-04-17 at 7 31 22 PM" src="https://user-images.githubusercontent.com/55719290/232632419-b97c461d-f665-4542-b5ec-080755766b89.png">
