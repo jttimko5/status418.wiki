@@ -31,7 +31,7 @@ Based on our usability testing, there was little to no confusion in how to navig
 ## Interacting with Relevant Media Displayed in AR
 <img width="393" alt="Screen Shot 2023-04-17 at 7 31 22 PM" src="https://user-images.githubusercontent.com/55719290/232632419-b97c461d-f665-4542-b5ec-080755766b89.png">
 
-This part of the usability flow deals with the media displayed in AR. During the usability test, users only had a 40% success rate when trying to move AR objects around. While this is not good, we believe that this is a result of the tests being done with paper mockups of the UI. When you see AR objects on an actual phone it is much more clear that they can be moved around. For the AR objects that can be interacted with such as photos, videos, and calendar events, we make it clear that there is an action associated with them. For the calendar events, there is a finger that indicates you can click on it to expand it to find out more about the date. For the photos, there is clear swipe functionality indicated by the dots and any videos or audio that comes up will have a play button over it.
+This part of the usability flow deals with the media displayed in AR. During the usability test, users only had a 40% success rate when trying to move AR objects around. While this is not good, we believe that this is a result of the tests being done with paper mockups of the UI. When you see AR objects on an actual phone it is much more clear that that interaction is possible. In fact, while informalling testing the MVP, users intuitively attempted to interact with the components.
 
 >[Calendar Event Code](https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/frontend/SmartNote/EventAccess.swift#L22)
 &
