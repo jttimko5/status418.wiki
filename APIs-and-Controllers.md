@@ -10,8 +10,8 @@
 
 2. Apple PhotoKit, EventKit, HealthKit
 >* Using PhotoKit, retrieve photos and videos on the user's phone in accordance with the keywords, especially corresponding to date, locations, and other keywords using content recognition. 
->* Using EventKit, retrieve calendar events from the date(s) that are passed in to the function. The function creates a window of a day on either side of each date, and accesses the event store to retrieve any calendar events within those windows. It concatenates these into a '\n' separated string and returns that. [the function](https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/frontend/SmartNote/EventAccess.swift#L22-L64)
->* Using HealthKit, retrieve step count fitness data from the date input. The function handles authorization and asynchronous retrieval of step data from the health store. It then sums the steps over the entire date and stores this in a published variable so it can be read. [the function](https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/frontend/SmartNote/HealthAccess.swift#L11-L97)
+>* Using EventKit, retrieve calendar events from the date(s) that are passed in to the function. The function creates a window of a day on either side of each date, and accesses the event store to retrieve any calendar events within those windows. It concatenates these into a '\n' separated string and returns that. [the function](https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/frontend/SmartNote/EventAccess.swift#L22)
+>* Using HealthKit, retrieve step count fitness data from the date input. The function handles authorization and asynchronous retrieval of step data from the health store. It then sums the steps over the entire date and stores this in a published variable so it can be read. [the function](https://github.com/jttimko5/status418/blob/4ddecbd808e992914d6a578685acbf2fd21ac9cc/frontend/SmartNote/HealthAccess.swift#L80)
 
 3. Apple Augmented Reality
 >* Display images, videos, calendar events, fitness data, and any other media using Apple's AR tools around the notebook. 
