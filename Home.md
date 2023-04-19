@@ -1,4 +1,4 @@
-## Table of contents
+## Table of Contents
 
 
 [Getting Started](https://github.com/jttimko5/status418/wiki/1.-Getting-Started)
